@@ -7,7 +7,7 @@ This modpack runs on Forge, and as such, requires some form of forge installed a
 Both of these methods have their own pros and cons, so I recommend seeing the below and deciding for yourself which one sounds right for you.
 
 # Forge #
-Pros:
+**Pros:**
 
 Very simple.
 
@@ -15,7 +15,7 @@ Familiar to older modders.
 
 Stays out of the way, you rarely notice it.
 
-Cons:
+**Cons:**
 
 Not user friendly.
 
@@ -25,7 +25,7 @@ Installation seems sketchy on its surface.
 
 
 # CurseForge #
-Pros:
+**Pros:**
 
 Very user-friendly and easy to understand.
 
@@ -33,7 +33,7 @@ Allows for multiple modpack installations.
 
 Can manage more games than Minecraft.
 
-Cons:
+**Cons:**
 
 The launcher displays occasional ads.
 
