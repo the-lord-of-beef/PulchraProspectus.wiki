@@ -9,34 +9,34 @@ Both of these methods have their own pros and cons, so I recommend seeing the be
 # Forge #
 **Pros:**
 
-Very simple.
+* Very simple.
 
-Familiar to older modders.
+* Familiar to older modders.
 
-Stays out of the way, you rarely notice it.
+* Stays out of the way, you rarely notice it.
 
 **Cons:**
 
-Not user friendly.
+* Not user friendly.
 
-Installation is slightly more complex.
+* Installation is slightly more complex.
 
-Installation seems sketchy on its surface.
+* Installation seems sketchy on its surface.
 
 
 # CurseForge #
 **Pros:**
 
-Very user-friendly and easy to understand.
+* Very user-friendly and easy to understand.
 
-Allows for multiple modpack installations.
+* Allows for multiple modpack installations.
 
-Can manage more games than Minecraft.
+* Can manage mods for more games than just Minecraft.
 
 **Cons:**
 
-The launcher displays occasional ads.
+* The launcher displays occasional ads.
 
-The program is related to bloatware software. It isn't harmful, but it lacks use.
+* The program is related to bloatware software. It isn't harmful, but it lacks use.
 
-Starts to hog storage space when managing multiple modpacks.
+* Starts to hog storage space when managing multiple modpacks.
