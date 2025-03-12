@@ -1,1 +1,1 @@
-This page is intended to outline installation of the modpack.
+This is the wiki for Pulchra Prospectus. Currently, it only serves to house installation instructions. I recommend starting with Installing Forge or Curseforge.
