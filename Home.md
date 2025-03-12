@@ -26,4 +26,4 @@ placeholder
 
 **How do I install it?**
 
-Installation instructions are included in the other pages of the Wiki. Look to the left.
+Installation instructions are included in the other pages of the Wiki. Look to the right.
