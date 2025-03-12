@@ -1,5 +1,7 @@
 Welcome to Pulchra Prospectus!
 
+***
+
 
 **What is the goal of this project?**
 
