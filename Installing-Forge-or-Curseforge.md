@@ -1,6 +1,6 @@
 This modpack runs on Forge, and as such, requires some form of forge installed and functional. There are two methods of doing so I am aware of, being installing either Forge or Curseforge. I personally use CurseForge to manage the modpack, but this doesn't mean it's required. Both of these methods have their own pros and cons, so I recommend seeing below and deciding for yourself which one sounds right for you.
 
-# Why Forge? #
+## Why Forge? ##
 **Pros:**
 
 * Very simple.
@@ -20,7 +20,7 @@ This modpack runs on Forge, and as such, requires some form of forge installed a
 Forge is very simple to use if you understand basic navigation of file structure, but for anyone less technically knowledgeable, it could be troublesome.
 
 
-# Why CurseForge? #
+## Why CurseForge? ##
 **Pros:**
 
 * Very user-friendly and easy to understand.
