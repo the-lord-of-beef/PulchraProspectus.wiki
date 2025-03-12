@@ -11,7 +11,7 @@ This modpack aims to create a diverse and beautiful Minecraft experience, which 
 **What’s included?**
 
 The current mod count is IIIII, not counting Minecraft and Forge in the list.
-The pack adds new content to farming, enchanting, exploration, redstone, animal husbandry; pretty mich any facet of Minecraft is intended to be expanded upon.
+The pack adds new content to farming, enchanting, exploration, redstone engineering, animal husbandry; pretty much any vanilla facet of Minecraft is intended to be expanded upon.
 
 
 **Can I join multiplayer?**
