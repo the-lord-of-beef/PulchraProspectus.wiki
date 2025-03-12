@@ -5,7 +5,7 @@ This modpack runs on Forge, and as such, requires some form of forge installed a
 
 Both of these methods have their own pros and cons, so I recommend seeing the below and deciding for yourself which one sounds right for you.
 
-##Forge##
+## Forge ##
 #Pros#
 Very simple.
 Familiar to older modders.
