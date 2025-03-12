@@ -42,8 +42,46 @@ Curseforge is a rather streamlined system, similar to other popular mod managers
 
 # Installing Forge #
 
-Placeholder
+This details how to install Forge. I recommend reading the whole guide before doing any of the steps.
+ 
+
+1. Go to this page.
+
+
+2. Click “installer” for Forge Version 43.3.0 for 1.19.2. It is important to make sure these numbers are right.
+
+
+3. This step can be touchy, so be careful. When you select the installer button, the page will redirect to a screen-wide ad. This ad can be easily paid for by anyone, and often sketchy individuals will pay for it. It's important to only focus on the very top of the screen, where a small button will appear that says "skip." This is the _only_ thing you should click on this page. Then it can be safely closed.
+
+
+4. The page will have downloaded a file called "forge-1.19.2-43.3.0-installer.jar". Upon opening the file, it will guide you through further installation.
+
+
+5. Once you've gone through the installer, Minecraft Forge should be installed!
+
+
+Notes:
+It's not uncommon for scammers to design their ads to look like Forge's page. This is why it's especially important to _only_ select the aforementioned button. Selecting anything in the ad could download something malicious.
+Something some scammers will even do is label their files the same as Forge's. An easy way to detect this is by checking the filename and extention carefully. If there is anything that isn't the same as the file mentioned, it could be fake.
+
 
 # Installing CurseForge #
 
-Placeholder
+
+1. Go to this page.
+
+
+2. Click “Get Curseforge App” in the top right.
+
+
+3. There will be two download options: Download on Overwolf or Download Standalone. I recommend downloading standalone, as the other option also installs the program “Overwolf,” which is practically useless. Pick one of these, and click it.
+
+
+4. Open the program you downloaded from this. It will guide you through the installation process.
+
+
+5. Curseforge should now be installed. Note that you do not need to make a Curseforge account to go through with any Curseforge downloads.
+
+
+Notes:
+Overwolf is some kind of app manager which, as far as I can tell, only serves to advertise to you and take up space. That's why I don't recommend installing it. It is not needed to install or use CurseForge.
