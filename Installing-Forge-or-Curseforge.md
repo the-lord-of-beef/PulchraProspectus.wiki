@@ -38,3 +38,12 @@ Forge is very simple to use if you understand basic navigation of file structure
 * Starts to hog storage space when managing multiple modpacks.
 
 Curseforge is a rather streamlined system, similar to other popular mod managers. It's a very accessible and straightforward program, but its tendency to advertise to users might turn some people away.
+
+
+# Installing Forge #
+
+Placeholder
+
+# Installing CurseForge #
+
+Placeholder
