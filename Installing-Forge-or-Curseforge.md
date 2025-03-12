@@ -45,7 +45,7 @@ Curseforge is a rather streamlined system, similar to other popular mod managers
 This details how to install Forge. I recommend reading the whole guide before doing any of the steps.
  
 
-1. Go to this page.
+1. Go to this page: https://files.minecraftforge.net/net/minecraftforge/forge/index_1.19.2.html
 
 
 2. Click “installer” for Forge Version 43.3.0 for 1.19.2. It is important to make sure these numbers are right.
@@ -68,7 +68,7 @@ Something some scammers will even do is label their files the same as Forge's. A
 # Installing CurseForge #
 
 
-1. Go to this page.
+1. Go to this page: https://www.curseforge.com
 
 
 2. Click “Get Curseforge App” in the top right.
