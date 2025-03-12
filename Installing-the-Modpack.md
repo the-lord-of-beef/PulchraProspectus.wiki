@@ -3,25 +3,25 @@ Placeholder
 # Installation via Forge #
 
 
-3. Download the newest version of the pack.
+1. Download the newest version of the pack.
 
 
-4. Find the file you just downloaded in your “downloads” folder, in the file explorer app. Right click on the file, and click “extract all”. You don’t need to change anything in the menu that opens, just click “extract.”
+2. Find the file you just downloaded in your “downloads” folder, in the file explorer app. Right click on the file, and click “extract all”. You don’t need to change anything in the menu that opens, just click “extract.”
 
 
-5. You should now have a new folder, named the same as the pack. This has the mod contents in it. There will be two folders inside of this, and a changelog. The changelog is for developer use, you can delete it if you want.
+3. You should now have a new folder, named the same as the pack. This has the mod contents in it. There will be two folders inside of this, and a changelog. The changelog is for developer use, you can delete it if you want.
 
 
-6. Now go to your Minecraft folder. Go to (C:\Users\your name\AppData\Roaming\.minecraft)
+4. Now go to your Minecraft folder. Go to (C:\Users\your name\AppData\Roaming\.minecraft)
 You can also easily get here by typing "%appdata%" into your file explorer search bar, the Minecraft folder should be at the top.
 
 
-7. One folder you downloaded is called “replace.” Select and drag the things in this folder into the Minecraft folder. Click to replace files in the destination if prompted.
+5. One folder you downloaded is called “replace.” Select and drag the things in this folder into the Minecraft folder. Click to replace files in the destination if prompted.
 
 
-8. This next step is more or less optional. When making a world to play in, you may want to copy the "post" folder to your world's folder. This step is tedious, as it would have to be done every time you make a new world. You don't have to do this if you don't want to, but this will change some parameters that drastically change some mob behaviors and mechanics. If making a world you want to keep and play in for a long time, I recommend doing this.
+6. This next step is more or less optional. When making a world to play in, you may want to copy the "post" folder to your world's folder. This step is tedious, as it would have to be done every time you make a new world. You don't have to do this if you don't want to, but this will change some parameters that drastically change some mob behaviors and mechanics. If making a world you want to keep and play in for a long time, I recommend doing this.
 
-9. You’re ready to go!
+7. You’re ready to go!
 
 
 
