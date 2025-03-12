@@ -19,4 +19,4 @@ Updating the modpack is a similar process to installation, but with a few import
 6. Your modpack should now be updated!
 
 
-There are a few things to know about updating. The reason you delete the old folders is in case any content was removed in an update. If you don't do this, you might end up with mods that aren't still supposed to be in the pack, or files that are just taking up space.
+The reason you delete the old folders is in case any content was removed in an update. If you don't do this, you might end up with mods that aren't still supposed to be in the pack, or files that are just taking up space.
