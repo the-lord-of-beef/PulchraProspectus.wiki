@@ -38,3 +38,5 @@ Can manage more games than Minecraft.
 The launcher displays occasional ads.
 
 The program is related to bloatware software. It isn't harmful, but it lacks use.
+
+Starts to hog storage space when managing multiple modpacks.
