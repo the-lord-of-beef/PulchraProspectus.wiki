@@ -3,7 +3,7 @@ This modpack runs on Forge, and as such, requires some form of forge installed a
 ## Why Forge? ##
 **Pros:**
 
-* Very simple.
+* Very simplistic.
 
 * Comes packaged with nothing other than itself.
 
@@ -11,7 +11,7 @@ This modpack runs on Forge, and as such, requires some form of forge installed a
 
 **Cons:**
 
-* Not user friendly.
+* Not very user friendly.
 
 * Installation is slightly more complex.
 
