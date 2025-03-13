@@ -20,7 +20,6 @@ Placeholder
 
 4. Now go to your Minecraft folder. Go to (C:\Users\your name\AppData\Roaming\.minecraft)
 You can also easily get here by typing "%appdata%" into your file explorer search bar, the Minecraft folder should be at the top.
-![Screenshot (2)](https://github.com/user-attachments/assets/8476c4e2-4212-400e-8e09-ee5cd0ea9287)
 
 
 5. One folder you downloaded is called “replace.” Select and drag the things in this folder into the Minecraft folder. Click to replace files in the destination if prompted.
