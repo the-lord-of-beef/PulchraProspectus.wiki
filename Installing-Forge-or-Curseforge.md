@@ -81,15 +81,21 @@ Something some scammers will even do is label their files the same as Forge's. A
 
 2. Click “Get Curseforge App” in the top right.
 
+![image](https://github.com/user-attachments/assets/e79a748e-6eda-423f-a593-a4a2b4352f88)
+
 
 3. There will be two download options: Download on Overwolf or Download Standalone. I recommend downloading standalone, as the other option also installs the program “Overwolf,” which is practically useless. Pick one of these, and click it.
+
+![image](https://github.com/user-attachments/assets/8027e1ae-c4db-4ed3-8950-ee6830d48600)
 
 
 4. Open the program you downloaded from this. It will guide you through the installation process.
 
+![image](https://github.com/user-attachments/assets/858d160f-302f-42c7-816f-4d13d325f3b2)
 
-5. Curseforge should now be installed. Note that you do not need to make a Curseforge account to go through with any Curseforge downloads.
+
+5. Curseforge should now be installed. 
 
 
 Notes:
-Overwolf is some kind of app manager which, as far as I can tell, only serves to advertise to you and take up space. That's why I don't recommend installing it. It is not needed to install or use CurseForge.
+Overwolf is some kind of app manager which, as far as I can tell, only serves to advertise to you and take up space. That's why I don't recommend installing it. It is not needed to install or use CurseForge. Also note that you do not need to make a CurseForge account to go through with any Curseforge downloads.
