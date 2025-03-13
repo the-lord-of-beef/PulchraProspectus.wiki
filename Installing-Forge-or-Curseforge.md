@@ -52,12 +52,16 @@ This details how to install Forge. I recommend reading the whole guide before do
 ![image](https://github.com/user-attachments/assets/c984b423-7319-47c6-a501-059b33c3f00e)
 
 
-3. This step can be touchy, so be careful. When you select the installer button, the page will redirect to a screen-wide ad. This ad can be easily paid for by anyone, and often sketchy individuals will pay for it. It's important to only focus on the very top of the screen, where a small button will appear that says "skip." This is the _only_ thing you should click on this page. Then it can be safely closed.
+3. This step can be touchy, so be careful. When you select the installer button, the page will redirect to a screen-wide ad. This ad can be easily paid for by anyone, and often sketchy individuals will pay for it. 
 ![image](https://github.com/user-attachments/assets/11e813ac-67f3-401a-b128-13df0daeba37)
-![image](https://github.com/user-attachments/assets/bda51e12-7506-4a95-9ef4-dc8c84d39888)
+
+It's important to only focus on the very top of the screen, where a small button will appear that says "skip." This is the _only_ thing you should click on this page. Then it can be safely closed.
+![image](https://github.com/user-attachments/assets/8d68273a-838a-4ef8-8f17-31926dbb5a5e)
+
 
 
 4. The page will have downloaded a file called "forge-1.19.2-43.3.0-installer.jar". Upon opening the file, it will guide you through further installation.
+
 ![image](https://github.com/user-attachments/assets/0c084179-b0b5-450e-ac79-2bd237688d19)
 
 
