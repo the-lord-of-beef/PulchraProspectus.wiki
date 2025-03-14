@@ -47,7 +47,7 @@ You can also easily get here by typing "%appdata%" into your file explorer searc
 * Name the profile.
 * Select Minecraft Version 1.19.2.
 * Make sure Game Type is Forge.
-* Modloader version should be forge-49.3.0.
+* Modloader version should be forge-43.3.0.
 * Select Create.
 
 ![image](https://github.com/user-attachments/assets/7e97999b-b691-4499-aa35-5fb5513ee813)
