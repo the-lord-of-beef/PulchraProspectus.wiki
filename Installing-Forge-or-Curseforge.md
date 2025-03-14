@@ -75,6 +75,8 @@ Something some scammers will even do is label their files the same as Forge's. A
 
 # Installing CurseForge #
 
+Before anything, make sure you have launched vanilla Minecraft version 1.19.2 at least once. This populates Minecraft's folders, and makes sure all of Forge's files go where they need to.
+
 
 1. Go to this page: https://www.curseforge.com
 
