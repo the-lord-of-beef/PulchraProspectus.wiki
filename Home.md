@@ -16,12 +16,12 @@ The pack adds new content to farming, enchanting, exploration, redstone engineer
 
 **Can I join multiplayer?**
 
-placeholder
+Pulchra Prospectus has a dedicated server. It's currently private, but limitations on who can join are not especially strict. Join the Discord and reach out for more info.
 
 
 **Where should I go for questions and suggestions?**
 
-placeholder
+The Pulchra Prospectus Discord server has a feedback channel.
 
 
 **How do I install it?**
