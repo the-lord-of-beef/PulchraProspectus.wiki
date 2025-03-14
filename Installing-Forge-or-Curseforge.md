@@ -13,7 +13,7 @@ This modpack runs on Forge, and as such, requires some form of forge installed a
 
 * Not very user friendly.
 
-* Installation is slightly more complex.
+* Mod management is more complicated.
 
 * Installation seems sketchy on its surface.
 
@@ -27,7 +27,7 @@ Forge is very simple to use if you understand basic navigation of file structure
 
 * Allows for multiple modpack installations.
 
-* Can manage mods for more games than just Minecraft.
+* Manages mods in a very non-destructive way.
 
 **Cons:**
 
