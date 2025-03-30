@@ -5,12 +5,12 @@
 
 **What is the goal of this project?**
 
-This modpack aims to create a diverse and beautiful Minecraft experience, which is designed to mostly match Minecraft's original art direction and not intrude on basic gameplay too heavily. It has tons of possibilities to encounter and branching optional content to experience. The pack is currently a work in progress.
+This modpack aims to create a diverse and beautiful Minecraft experience, which is designed to introduce huge overhauls and new content while not straying too far from vanilla progression. It has tons of possibilities to encounter and branching optional content to experience. The pack is currently a work in progress.
 
 
 **What’s included?**
 
-The current mod count is IIIII, not counting Minecraft and Forge in the list.
+The current mod count is 150.
 The pack adds new content to farming, enchanting, exploration, redstone engineering, animal husbandry; pretty much any vanilla facet of Minecraft is intended to be expanded upon.
 
 
