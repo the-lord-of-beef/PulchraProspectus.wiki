@@ -1,5 +1,3 @@
-Placeholder
-
 # Installation via Forge #
 
 
