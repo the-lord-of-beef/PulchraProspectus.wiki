@@ -77,7 +77,14 @@ You can also easily get here by going to your CurseForge Minecraft profile. Sele
 ![image](https://github.com/user-attachments/assets/232ac361-e52f-4820-8a10-b1feb3200621)
 
 
+You should also be able to back out of this folder and find a folder named the same thing as your mod profile.
+
+![image](https://github.com/user-attachments/assets/0fd50058-9740-45e0-9b37-de5f5f79348b)
+
+
 7. One folder you downloaded is called “replace.” Select and drag the things in this folder into your profile folder. Click to replace files in the destination if prompted.
+
+![image](https://github.com/user-attachments/assets/5ef0237a-d5d6-4ae6-b2d4-f678ff79da11)
 
 
 8. This next step is more or less optional. When making a world to play in, you may want to copy the "post" folder to your world's folder. This step is tedious, as it would have to be done every time you make a new world. You don't have to do this if you don't want to, but this will change some parameters that drastically change some mob behaviors and mechanics. If making a world you want to keep and play in for a long time, I recommend doing this.
