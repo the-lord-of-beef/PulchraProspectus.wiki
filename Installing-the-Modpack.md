@@ -79,6 +79,8 @@ You can also easily get here by going to your CurseForge Minecraft profile. Sele
 
 You should also be able to back out of this folder and find a folder named the same thing as your mod profile.
 
+![image](https://github.com/user-attachments/assets/fe170ab4-bb50-43f6-b9a4-6b77612dec44)
+
 ![image](https://github.com/user-attachments/assets/0fd50058-9740-45e0-9b37-de5f5f79348b)
 
 
