@@ -15,11 +15,18 @@ Updating the modpack is a similar process to installation, but with a few import
 
 3. You should now have a new folder, named the same as the pack. This has the mod contents in it. There will be two folders inside of this, and a changelog. The changelog is for developer use, you can delete it if you want.
 
+![image](https://github.com/user-attachments/assets/709f6c9a-6845-4d6e-8134-affb6b6e8042)
+
 
 4. Now go to your Minecraft folder. This will be the same as your install folder.
 
 
 5. One folder you downloaded is called “replace.” You should open this folder. Find the folders in your Minecraft folder that share the same names. These folders need to be deleted. Once that's done, place the "replace" folders in the Minecraft folder. They should replace the folders you deleted.
+
+![image](https://github.com/user-attachments/assets/c260a7e0-bf2e-4199-ad78-7c7dab25beae)
+
+
+![image](https://github.com/user-attachments/assets/65d60c51-c69b-4d07-8fc6-c15f22ee840b)
 
 
 6. Your modpack should now be updated!
