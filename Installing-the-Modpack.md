@@ -3,6 +3,8 @@
 
 1. Download the newest version of the pack. To do this, go back to the PulchraProspectus GitHub page. There will be a button labeled "Code." Click this, then click "Download ZIP."
 
+![image](https://github.com/user-attachments/assets/022ff6ec-06a7-4b14-8ceb-98ca6d9dbde5)
+
 ![image](https://github.com/user-attachments/assets/558e89f7-63b2-4372-927a-40f643f23253)
 
 
