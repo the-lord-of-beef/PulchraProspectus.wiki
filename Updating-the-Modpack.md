@@ -3,6 +3,8 @@ Updating the modpack is a similar process to installation, but with a few import
 
 1. Download the newest version of the pack. To do this, go back to the PulchraProspectus GitHub page. There will be a button labeled "Code." Click this, then click "Download ZIP."
 
+![image](https://github.com/user-attachments/assets/6d772d20-99ac-46c4-ad91-95882540d753)
+
 ![image](https://github.com/user-attachments/assets/558e89f7-63b2-4372-927a-40f643f23253)
 
 
