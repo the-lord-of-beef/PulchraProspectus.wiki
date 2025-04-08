@@ -58,6 +58,8 @@ You can also easily get here by typing "%appdata%" into your file explorer searc
 
 3. Download the newest version of the pack. To do this, go back to the PulchraProspectus GitHub page. There will be a button labeled "Code." Click this, then click "Download ZIP."
 
+![image](https://github.com/user-attachments/assets/04fbcdb1-c784-43e2-9dd8-56b1d78d421d)
+
 ![image](https://github.com/user-attachments/assets/558e89f7-63b2-4372-927a-40f643f23253)
 
 
