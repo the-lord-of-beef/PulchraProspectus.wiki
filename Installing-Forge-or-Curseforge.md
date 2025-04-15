@@ -51,7 +51,7 @@ This details how to install Forge. I recommend reading the whole guide before do
 2. Go to this page: https://files.minecraftforge.net/net/minecraftforge/forge/index_1.19.2.html
 
 
-3. Click “installer” for Forge Version 43.3.0 for 1.19.2. It is important to make sure these numbers are right. If they aren't, you can expand the "Show all Versions" button, and scroll down to find the right one.
+3. Click “installer” for Forge Version 43.5.0 for 1.19.2. It is important to make sure these numbers are right. If they aren't, you can expand the "Show all Versions" button, and scroll down to find the right one.
 ![image](https://github.com/user-attachments/assets/c984b423-7319-47c6-a501-059b33c3f00e)
 
 
@@ -63,7 +63,7 @@ It's important to only focus on the very top of the screen, where a small button
 ![image](https://github.com/user-attachments/assets/8d68273a-838a-4ef8-8f17-31926dbb5a5e)
 
 
-5. The page will have downloaded a file called "forge-1.19.2-43.3.0-installer.jar". Upon opening the file, it will guide you through further installation.
+5. The page will have downloaded a file called "forge-1.19.2-43.5.0-installer.jar". Upon opening the file, it will guide you through further installation.
 
 ![image](https://github.com/user-attachments/assets/0c084179-b0b5-450e-ac79-2bd237688d19)
 
